@@ -1,0 +1,17 @@
+APURAÇÃO DOS VOTOS
+==============================
+
+Eleitores aptos: 3
+Cédulas registradas: 2
+Total de votos nominais: 5
+Votos brancos (somando os cinco cargos): 0
+Votos nulos (somando os cinco cargos): 5
+
+RESULTADOS POR CANDIDATO
+==============================
+
+Candidato: José da Silva | Número: 7321 | Partido: PTB | Cargo: Deputado Federal | Estado: MG | Votos: 0 (0%)
+Candidato: Carlos Nascimento | Número: 18151 | Partido: MDB | Cargo: Deputado Estadual | Estado: MG | Votos: 1 (100.0%)
+Candidato: Maria Oliveira | Número: 123 | Partido: PSD | Cargo: Senador | Estado: MG | Votos: 1 (100.0%)
+Candidato: João Pereira | Número: 45 | Partido: PL | Cargo: Governador | Estado: MG | Votos: 1 (100.0%)
+Candidato: Paulo da Cunha | Número: 18 | Partido: PT | Cargo: Presidente | Estado: SP | Votos: 2 (100.0%)

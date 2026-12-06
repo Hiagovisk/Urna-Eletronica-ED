@@ -1,0 +1,5 @@
+7321;José da Silva;PTB;F;MG
+18151;Carlos Nascimento;MDB;E;MG
+123;Maria Oliveira;PSD;S;MG
+45;João Pereira;PL;G;MG
+18;Paulo da Cunha;PT;P;SP
